@@ -1,0 +1,6 @@
+{
+  "name": "Maps Planner Kota Tanjungpinang",
+  "description": "Sistem Informasi WebGIS Pendataan Pertamanan dan Pemakaman Dinas Lingkungan Hidup dan Kehutanan (DLHK) Kota Tanjungpinang, Provinsi Kepulauan Riau",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
